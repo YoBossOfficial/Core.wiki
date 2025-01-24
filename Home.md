@@ -88,7 +88,8 @@ En cambio, debe enfocarse en la **venta y mejora continua de los features desarr
     2. EBITDA
 - **Transparencia:** Compartimos nuestro progreso diario en canales oficiales y generamos un log público.
 - **Herramienta Organizativa:** GitHub (Organización: Robin Fow).
+-**Comunicación:** Priorizaremos la comunucación asyncrona para faciltiar el trabajo Remoto y descentralizar la comunicación.
 
 ---
 
-> _Continuará..._
+
